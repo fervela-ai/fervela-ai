@@ -1,8 +1,8 @@
 # Patents · 專利清單
 
-**150 granted patents** as inventor — US 57 · Taiwan 62 · China 31 (2012–2026), on LED R&D and MicroLED displays, at Genesis Photonics (新世紀光電) and PlayNitride (錼創). First inventor on 25 of the 57 US patents (49 of 150 overall).
+**150 granted patents** as inventor — US 57 · Taiwan 62 · China 31 (2012–2026), in LED / MicroLED R&D, at Genesis Photonics (新世紀光電) and PlayNitride (錼創). First inventor on 25 of the 57 US patents (49 of 150 overall).
 
-**150 項已核准專利**（美國 57、台灣 62、中國 31，2012–2026），LED 研發與 MicroLED 顯示；美國專利 57 項中 25 項為第一發明人（全部 150 項中 49 項）。
+**150 項已核准專利**（美國 57、台灣 62、中國 31，2012–2026），LED / MicroLED R&D；美國專利 57 項中 25 項為第一發明人（全部 150 項中 49 項）。
 
 Each link opens the patent on Google Patents; every entry was checked to list Chih-Ling Wu (吳志凌) as an inventor; "first inventor" follows the inventor order shown on Google Patents. The same invention filed in several countries counts once per country.
 
