@@ -1,6 +1,6 @@
 # Patents · 專利清單
 
-**150 granted patents** as inventor — US 57 · Taiwan 62 · China 31 (2012–2026), in LED / MicroLED R&D, at Genesis Photonics (新世紀光電) and PlayNitride (錼創). The "Assignee" column is the original applicant exactly as listed on Google Patents. First inventor on 25 of the 57 US patents (49 of 150 overall).
+**150 granted patents** as inventor — US 57 · Taiwan 62 · China 31 (2012–2026), in LED / MicroLED R&D, at Genesis Photonics (新世紀光電) and PlayNitride (錼創). The "Original assignee" column is the company that filed the application (as listed on Google Patents); some patents were later transferred to other companies. 「原申請人」為提出申請時的公司，部分專利日後已轉讓。 First inventor on 25 of the 57 US patents (49 of 150 overall).
 
 **150 項已核准專利**（美國 57、台灣 62、中國 31，2012–2026），LED / MicroLED R&D；美國專利 57 項中 25 項為第一發明人（全部 150 項中 49 項）。
 
@@ -8,7 +8,7 @@ Each link opens the patent on Google Patents; every entry was checked to list Ch
 
 ## United States · 美國 (57)
 
-| # | Patent | Title | Published | Assignee | First inventor |
+| # | Patent | Title | Published | Original assignee | First inventor |
 |---|---|---|---|---|---|
 | 1 | [US12733302B2](https://patents.google.com/patent/US12733302B2) | Micro light-emitting element, micro light-emitting display device including the same, and method for manufacturing the same | 2026 | PlayNitride Display Co Ltd |  |
 | 2 | [US12598843B2](https://patents.google.com/patent/US12598843B2) | Micro light-emitting diode display device | 2026 | PlayNitride Display Co Ltd |  |
@@ -70,7 +70,7 @@ Each link opens the patent on Google Patents; every entry was checked to list Ch
 
 ## Taiwan · 台灣 (62)
 
-| # | Patent | Title | Published | Assignee | First inventor |
+| # | Patent | Title | Published | Original assignee | First inventor |
 |---|---|---|---|---|---|
 | 1 | [TW202527780A](https://patents.google.com/patent/TW202527780A) | 發光元件結構及顯示裝置 | 2025 | 錼創顯示科技股份有限公司 |  |
 | 2 | [TW202512463A](https://patents.google.com/patent/TW202512463A) | 微型發光元件、包含其的微型發光顯示裝置及其製造方法 | 2025 | 錼創顯示科技股份有限公司 |  |
@@ -137,7 +137,7 @@ Each link opens the patent on Google Patents; every entry was checked to list Ch
 
 ## China · 中國 (31)
 
-| # | Patent | Title | Published | Assignee | First inventor |
+| # | Patent | Title | Published | Original assignee | First inventor |
 |---|---|---|---|---|---|
 | 1 | [CN113299679A](https://patents.google.com/patent/CN113299679A) | 发光二极管微型显示装置 | 2021 | PlayNitride Inc |  |
 | 2 | [CN112259573A](https://patents.google.com/patent/CN112259573A) | 微型发光二极管显示器 | 2021 | PlayNitride Inc |  |
