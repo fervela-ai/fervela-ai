@@ -64,7 +64,7 @@ Each link opens the patent on Google Patents; every entry was checked to list Ch
 | 52 | [US8674396B1](https://patents.google.com/patent/US8674396B1) | Electrode pad structure of light emitting device | 2014 | Genesis Photonics Inc | ✓ |
 | 53 | [US2013277641A1](https://patents.google.com/patent/US20130277641A1) | Semiconductor light emitting device and flip chip package device | 2013 | Genesis Photonics Inc |  |
 | 54 | [US2013221394A1](https://patents.google.com/patent/US20130221394A1) | Light emitting diode and flip-chip light emitting diode package | 2013 | Genesis Photonics Inc |  |
-| 55 | [US2013153944A1](https://patents.google.com/patent/US20130153944A1) | Semiconductor package structure | 2013 | Individual |  |
+| 55 | [US2013153944A1](https://patents.google.com/patent/US20130153944A1) | Semiconductor package structure | 2013 | Genesis Photonics Inc |  |
 | 56 | [US2013146915A1](https://patents.google.com/patent/US20130146915A1) | Light emitting diode and flip-chip light emitting diode package | 2013 | Genesis Photonics Inc |  |
 | 57 | [US2013134464A1](https://patents.google.com/patent/US20130134464A1) | Light emitting diode device and flip-chip packaged light emitting diode device | 2013 | Genesis Photonics Inc |  |
 
